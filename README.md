@@ -1,8 +1,21 @@
 # 企业知识库问答助手
 
+<p align="center">
+  <a href="https://github.com/kangpc/knowledge-base/stargazers"><img src="https://img.shields.io/github/stars/kangpc/knowledge-base?style=social" alt="GitHub Stars"></a>
+  <a href="https://github.com/kangpc/knowledge-base/blob/main/LICENSE"><img src="https://img.shields.io/badge/license-MIT-blue.svg" alt="License"></a>
+  <img src="https://img.shields.io/badge/python-3.10+-green.svg" alt="Python">
+  <img src="https://img.shields.io/badge/RAG-Hybrid%20Retrieval-orange" alt="RAG">
+</p>
+
 > 基于三阶段 RAG 流水线的企业文档问答系统：混合召回（语义 + BM25）→ Cross-Encoder 精排 → LLM 生成
 
 ![screenshot](assets/screenshot.png)
+
+---
+
+**如果这个项目对你有帮助，欢迎点个 ⭐ Star 支持一下！你的 Star 是我持续更新的动力 🙏**
+
+---
 
 ---
 
@@ -197,3 +210,28 @@ top-4 chunks 注入 Prompt，约束 LLM：
 - 只基于提供的文档回答
 - 找不到相关内容直接说明，不编造
 - 回答控制在 200 字以内
+
+---
+
+## Contributing
+
+欢迎 PR 和 Issue！如果你有好的想法或发现了问题，请随时提出。
+
+1. Fork 本仓库
+2. 创建你的 feature 分支（`git checkout -b feature/amazing-feature`）
+3. 提交改动（`git commit -m 'Add some amazing feature'`）
+4. 推送到分支（`git push origin feature/amazing-feature`）
+5. 开一个 Pull Request
+
+---
+
+## License
+
+本项目基于 [MIT License](LICENSE) 开源，你可以自由使用、修改和分发。
+
+---
+
+<p align="center">
+如果这个项目对你有帮助，请给个 ⭐ Star 支持一下！<br>
+<a href="https://github.com/kangpc/knowledge-base/stargazers">⭐ Star on GitHub</a>
+</p>
