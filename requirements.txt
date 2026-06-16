@@ -1,0 +1,10 @@
+streamlit
+langchain
+langchain-community
+langchain-openai
+langchain-text-splitters
+chromadb
+rank-bm25
+sentence-transformers
+pdfplumber
+python-dotenv
